@@ -1,0 +1,136 @@
+.emi {
+  --bg: #ffffff;
+  --text: #1c2430;
+  --muted: #5c6878;
+  --border: #cfd6df;
+  --accent: #1f6f5c;
+  --accent-soft: #e6f3ef;
+  --danger: #b3261e;
+
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 24px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.emi h1 {
+  margin: 0 0 20px;
+  font-size: 1.35rem;
+}
+
+.emi__form {
+  display: grid;
+  gap: 16px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.field__row {
+  display: flex;
+  gap: 8px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  font: inherit;
+  color: inherit;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.field select {
+  width: auto;
+}
+
+.field input:focus-visible,
+.field select:focus-visible,
+.emi__reset:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.field input[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.field__error {
+  margin: 6px 0 0;
+  font-size: 0.8125rem;
+  color: var(--danger);
+}
+
+.emi__reset {
+  justify-self: start;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 0.875rem;
+  color: var(--muted);
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.emi__reset:hover {
+  color: var(--text);
+}
+
+.emi__results {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: grid;
+  gap: 10px;
+}
+
+.result {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.result__label {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.result__value {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.result--highlight {
+  padding: 14px 16px;
+  background: var(--accent-soft);
+  border-radius: 10px;
+}
+
+.result--highlight .result__label {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.result--highlight .result__value {
+  color: var(--accent);
+  font-size: 1.5rem;
+}
+
+.emi__placeholder {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
